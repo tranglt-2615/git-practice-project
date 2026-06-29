@@ -1,1 +1,3 @@
-day la file text.txt cua branch develop
+this is my file index.txt for write testcase
+- email: le.thi.trang@sun-asterisk.com
+- phone: 09446483865
